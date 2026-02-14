@@ -1,0 +1,8 @@
+id_funcionario,nome,email,cargo,salario,gestor_id,departamento_id,data_contratacao
+1,Ana Silva,ana@empresa.com,Programador,5000.0,1,1,2024-01-10
+2,Pedro Santos,pedro@empresa.com,Programador,5200.0,1,1,2024-02-15
+3,Lucas Lima,lucas@empresa.com,Analista,4000.0,2,2,2023-11-20
+4,Maria Souza,maria@empresa.com,Assistente,3500.0,2,2,2024-03-01
+5,Juliana Alves,juliana@empresa.com,Analista RH,4200.0,3,3,2023-09-10
+6,Rafael Costa,rafael@empresa.com,Contador,4800.0,4,4,2024-04-05
+7,Bruno Ferreira,bruno@empresa.com,Engenheiro,6000.0,1,5,2023-08-18
